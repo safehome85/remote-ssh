@@ -1,0 +1,33 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+PROJECT.md
+*.key
+*.pem
+*.ppk
+*.p12
+*.pfx
+*.jks
+*.keystore
+local.properties
+clients.json
+cli_tokens.json
+snippets.json
+
+# Build outputs & binaries
+dist/
+*.exe
+*.bin
+*.apk
+*.aab
+*.log
+
+# OS & Python cache
+.DS_Store
+__pycache__/
+*.pyc
+
+# Android / Gradle build artifacts
+.gradle/
+**/build/
